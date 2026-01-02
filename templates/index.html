@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Explorer</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="">
+    <link rel="stylesheet" href="../static/css/style.css">
+    
+
+
+    <!-- <link rel="stylesheet" href="/static/css/style.css"> -->
+<link href="https://fonts.googleapis.com/css2?family=Agu+Display&family=Bungee+Shade&family=Estonia&family=Iceland&family=Monofett&family=Playpen+Sans:wght@100..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=Tagesschrift&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="div1">
+            <img class="logo" src="../static/photos/logo.png" alt="">
+
+        <h1 class="h1">Music Explorer</h1>
+    </div>
+        <nav>
+            <a href="{{ url_for('home') }}">Home</a>
+            <a href="{{ url_for('about') }}">about</a>
+            <!-- <a href="about.html">About</a> -->
+            <a href="{{ url_for('contact') }}">Contact</a>
+        </nav>
+    
+    </header>
+    
+    <main>
+        <form action="/" method="POST" class="form">
+
+            <label id="label" for="">Search for a song:
+              
+            </label> 
+            <BR>    </BR>
+            <input id="input_box" type="text" name="search" required placeholder="e.g. Believer" class="input_box"><br>
+            
+                
+            <button class="button">Search 🔎</button>
+   
+        </form>
+    </main>
+
+    <section class="steps">
+        <div class="step">
+            <div class="icon">🎧</div>
+            <h3>Search the Song</h3>
+            <p>Search your favourite song and hit the search button.
+            </p>
+        </div>
+        <div class="step">
+            <div class="icon">⬇</div>
+            <h3>Click Download</h3>
+            <p>Our system fetches the song details securely.
+                </p>
+        </div>
+        <div class="step">
+            <div class="icon">🎶</div>
+            <h3>Enjoy your music</h3>
+            <p>Listen offline anytime, anywhere.
+                </p>
+        </div>
+
+    </section>
+
+    <footer>
+        <p> © 2025 Music Explorer | Made with ❤ by Sahil </p>
+       </footer>
+       
+</body>
+</html>

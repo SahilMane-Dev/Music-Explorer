@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Music Downloader</title>
+    <link rel="stylesheet" href="../static/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Agu+Display&family=Bungee+Shade&family=Estonia&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Iceland&family=Inconsolata:wght@200..900&family=Monofett&family=Playpen+Sans:wght@100..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=Tagesschrift&display=swap" rel="stylesheet">
+<style>
+    body{
+       
+       /* background-image: url(photos/background1.png); */
+        /* background-repeat: no-repeat; */
+        background-size: auto;
+        height: 100vh;
+    }
+
+  
+</style>
+</head>
+
+<body >
+    <header>
+        <div>
+            <img class="logo" src="../static/photos/logo.png" alt="">
+        <h1 class="h1">About - Music Explorer</h1>
+    </div>
+        <nav>
+            <a href="{{ url_for('home') }}">Home</a>
+            <a href="{{ url_for('about') }}">about</a>
+            <!-- <a href="about.html">About</a> -->
+            <a href="{{ url_for('contact') }}">Contact</a>
+        </nav>
+    
+    </header>    
+
+    <main class="About_main">
+        <section class="about-hero">
+            <h2>About Music Downloader</h2>
+            <p>Music Downloader is a simple and fast tool to download songs.
+                It is built for users who love easy, ad-free access to their favourite music.
+            </p>
+
+        </section>
+
+        <section class="feautres">
+            <div class="feautre-card">
+                <div class="icon">🎧</div>
+                <h3>Fast Downloads</h3>
+                <p>Download your favourite songs in just one click, no waiting time.</p>
+            </div>
+
+            <div class="feautre-card">
+                <div class="icon">🔒</div>
+                <h3>Safe & Secure</h3>
+                <p>No ads, no viruses - 100% safe to use.</p>
+            </div>
+
+            <div class="feautre-card">
+                <div class="icon">🎼</div>
+                <h3>Simple to use</h3>
+                <p>Simply search for a song and click download. That’s it!</p>
+            </div> 
+
+        </section>
+
+        <section class="devloper">
+            <h2>About the Devloper</h2>
+            <p>Hi, I’m Sahil, a full-stack developer in training.
+                This project is part of my journey to master Python and web development.
+            </p>
+
+        </section>
+       
+    </main>
+
+    <footer>
+       <p> © 2025 Music Explorer | Made with ❤ by Sahil </p>
+      </footer>
+      
+    
+</body>
+</html>
